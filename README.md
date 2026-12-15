@@ -1,26 +1,44 @@
-﻿# DevOps Git Workflow Lab
+# DevOps Git Workflow Lab
 
-## Project Overview
-This project demonstrates professional Git version-control practices through a practical DevOps workflow.
+## 1. Project Overview
 
-It covers repository initialization, branching strategies, feature development, Pull Requests, merge conflict handling, and GitHub collaboration.
+This project demonstrates practical Git version-control practices through a structured DevOps workflow. It covers repository management, branching strategies, feature development, GitHub Pull Requests, merge conflict resolution, and project documentation.
 
-## Objectives
+## 2. Project Objectives
+
 - Understand Git repository management.
 - Implement feature-based branching.
-- Practice meaningful Git commits.
-- Work with GitHub Pull Requests.
+- Maintain meaningful commit history.
+- Practice GitHub Pull Request workflows.
 - Demonstrate merge conflict resolution.
-- Maintain project documentation.
-- Apply .gitignore best practices.
+- Organize project documentation.
+- Apply `.gitignore` best practices.
 
-## Technology Stack
-- Git
-- GitHub
-- HTML5
-- Visual Studio Code
+## 3. Technology Stack
 
-## Branching Strategy
+| Technology | Purpose |
+|---|---|
+| Git | Version control |
+| GitHub | Remote repository and collaboration |
+| HTML5 | Demo web page |
+| Visual Studio Code | Development environment |
+
+## 4. Project Structure
+
+    task-4/
+    ├── .github/
+    │   └── PULL_REQUEST_TEMPLATE/
+    │       └── pull_request_template.md
+    ├── docs/
+    │   ├── branching-strategy.md
+    │   └── git-workflow.md
+    ├── screenshots/
+    ├── src/
+    │   └── index.html
+    ├── .gitignore
+    └── README.md
+
+## 5. Branching Strategy
 
 | Branch | Purpose |
 |---|---|
@@ -29,24 +47,57 @@ It covers repository initialization, branching strategies, feature development, 
 | feature/deployment-status | Deployment status feature |
 | feature/update-heading | Application heading update |
 
-## Git Workflow Implemented
-1. Initialized a local Git repository.
-2. Created main and dev branches.
-3. Developed features using separate feature branches.
-4. Used descriptive commit messages.
-5. Pushed branches to GitHub.
-6. Created and merged a Pull Request.
-7. Demonstrated Git stash.
-8. Created and resolved a merge conflict.
-9. Published changes to the remote repository.
+## 6. Git Workflow Implemented
 
-## Merge Conflict Demonstration
+1. Initialized the local Git repository.
+2. Created and configured the main and dev branches.
+3. Created separate feature branches.
+4. Implemented application changes.
+5. Committed changes using descriptive commit messages.
+6. Connected the local repository to GitHub.
+7. Pushed branches to the remote repository.
+8. Created and merged a feature Pull Request.
+9. Practiced Git stash and stash pop.
+10. Introduced and resolved a merge conflict.
+11. Updated remote branches with the latest changes.
 
-A conflict was intentionally introduced by modifying the same HTML heading differently in dev and feature/update-heading.
+## 7. Merge Conflict Demonstration
 
-The conflict was resolved by combining both changes:
+A merge conflict was intentionally introduced by modifying the same HTML heading in two branches.
+
+The conflict was resolved by combining both changes into the following heading:
 
 `DevOps Git Workflow Lab - Development & Feature Release`
 
-## Project Outcome
-Successfully implemented a Git-based DevOps project demonstrating version control, branching, collaboration, and conflict resolution.
+The resolution was committed and pushed to the remote development branch.
+
+## 8. Useful Git Commands
+
+| Command | Purpose |
+|---|---|
+| `git init` | Initialize a repository |
+| `git branch` | List branches |
+| `git switch -c dev` | Create and switch branches |
+| `git add .` | Stage changes |
+| `git commit -m "message"` | Commit changes |
+| `git push origin dev` | Push development branch |
+| `git stash` | Temporarily save changes |
+| `git stash pop` | Restore stashed changes |
+| `git merge branch-name` | Merge another branch |
+| `git status` | Check repository status |
+| `git log --oneline --graph` | View commit history |
+
+## 9. Key Learnings
+
+- Git repository initialization and management.
+- Branch-based development.
+- Remote repository synchronization.
+- Pull Request collaboration.
+- Merge conflict identification and resolution.
+- Stashing and restoring changes.
+- Commit history management.
+- Project documentation.
+
+## 10. Project Outcome
+
+Successfully developed a Git-based DevOps project demonstrating practical version control, branching, collaboration, and merge conflict resolution using Git and GitHub.

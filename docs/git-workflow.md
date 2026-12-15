@@ -11,12 +11,14 @@ git branch -M main
 
 ## 2. Branch Creation
 
-Created separate branches for development and feature implementation.
+Created separate branches to organize development and feature implementation.
 
 ```bash
 git switch -c dev
 git switch -c feature/deployment-status
 ```
+
+Feature branches isolate individual changes from the development branch.
 
 ## 3. Feature Development
 
@@ -33,8 +35,14 @@ Connected the local repository to GitHub.
 
 ```bash
 git remote add origin <repository-url>
+```
+
+Published the branches to GitHub:
+
+```bash
 git push -u origin main
 git push -u origin dev
+git push -u origin feature/deployment-status
 ```
 
 ## 5. Pull Request Workflow
@@ -58,6 +66,8 @@ Used Git stash to temporarily save uncommitted changes while switching branches.
 git stash push -m "feature heading change"
 git stash pop
 ```
+
+This allowed the changes to be restored on the intended feature branch.
 
 ## 7. Merge Conflict Demonstration
 
@@ -110,3 +120,7 @@ git remote -v
 ```
 
 These commands helped verify branch organization, working-tree status, remote configuration, and project history.
+
+## 11. Git Workflow Outcome
+
+Successfully demonstrated repository initialization, branch management, feature development, remote synchronization, Pull Requests, Git stash, and merge conflict resolution using Git and GitHub.
