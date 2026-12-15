@@ -8,14 +8,14 @@ This project follows a feature-based Git branching strategy to separate stable c
 
 ### Main Branch
 
-- Name: `main`
-- Purpose: Maintains the stable project version.
+- **Name:** `main`
+- **Purpose:** Maintains the stable project version.
 - Changes are integrated after development and validation.
 
 ### Development Branch
 
-- Name: `dev`
-- Purpose: Integrates development changes and feature implementations.
+- **Name:** `dev`
+- **Purpose:** Integrates development changes and feature implementations.
 - Acts as the integration branch before changes reach `main`.
 
 ### Feature Branches
@@ -29,9 +29,10 @@ Feature branches isolate changes and help maintain an organized development work
 
 ## 3. Workflow
 
+The project follows this branching workflow:
+
 ```text
                  main
-                   |
                    |
                   dev
                    |
@@ -47,6 +48,10 @@ Feature branches isolate changes and help maintain an organized development work
            Conflict Resolution
                    |
                   dev
+                   |
+             Pull Request
+                   |
+                  main
 ```
 
 ## 4. Branching Best Practices
@@ -54,7 +59,7 @@ Feature branches isolate changes and help maintain an organized development work
 - Keep the `main` branch stable.
 - Use descriptive feature branch names.
 - Create meaningful commit messages.
-- Avoid making unrelated changes in one commit.
+- Avoid unrelated changes in one commit.
 - Merge feature branches through Pull Requests where appropriate.
 - Resolve merge conflicts carefully.
 - Push completed changes to the remote repository.
